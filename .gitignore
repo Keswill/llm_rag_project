@@ -1,0 +1,16 @@
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略虚拟环境 (如果你建在了项目目录下)
+miniconda/
+envs/
+.conda/
+
+# 忽略大模型下载的缓存
+.cache/
+huggingface/
+
+# 忽略你之后可能用到的环境变量秘钥文件
+.envminiconda.sh
+miniconda.sh
